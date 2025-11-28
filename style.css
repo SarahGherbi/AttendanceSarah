@@ -1,0 +1,176 @@
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    padding: 25px;
+    background: #f7fbff;
+    color: #2d3e50;
+}
+
+/* Titles */
+h1, h2 {
+    text-align: center;
+    font-weight: 600;
+    color: #2d3e50;
+    margin-bottom: 20px;
+}
+
+/* Search */
+#searchName {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #a7c8ff;
+    background: white;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+#searchName:focus {
+    border-color: #7baeff;
+    box-shadow: 0 0 5px #c7ddff;
+}
+
+/* Buttons */
+.buttons button {
+    padding: 12px 18px;
+    margin: 5px;
+    background: linear-gradient(135deg, #a7c8ff, #7baeff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(123,174,255,0.4);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(167,200,255,0.3);
+}
+
+table th {
+    background: #a7c8ff;
+    color: #2d3e50;
+    padding: 12px;
+    font-weight: 600;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #dce9f9;
+}
+
+/* Hover aesthetic */
+tbody tr:hover {
+    background: #e9f2ff;
+    transition: 0.2s;
+}
+
+/* Form */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(167,200,255,0.3);
+    width: 400px;
+    margin: auto;
+}
+
+label {
+    display: inline-block;
+    width: 100px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+input {
+    padding: 8px;
+    width: 250px;
+    margin-bottom: 10px;
+    border: 2px solid #a7c8ff;
+    border-radius: 8px;
+    background: #ffffff;
+    outline: none;
+}
+
+input:focus {
+    border-color: #7baeff;
+    box-shadow: 0 0 5px #c7ddff;
+}
+
+button[type="submit"] {
+    background: linear-gradient(135deg, #a7c8ff, #7baeff);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+button[type="submit"]:hover {
+    box-shadow: 0 4px 10px rgba(123,174,255,0.4);
+}
+
+/* Errors */
+.error {
+    color: #ff5b5b;
+    font-size: 0.8rem;
+    margin-left: 5px;
+}
+
+
+/* SESSION cells (left baby-blue border) */
+td.session {
+    border-left: 4px solid #7baeff;
+    background: #f8fbff;
+    position: relative;
+}
+
+/* PARTICIPATION cells (left lavender border) */
+td.participation {
+    border-left: 4px solid #b8a8ff;
+    background: #faf8ff;
+    position: relative;
+}
+
+
+.top-add-button {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Fancy Add Student Button */
+.add-btn {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #a7c8ff, #7baeff);
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(123,174,255,0.35);
+    transition: 0.2s ease;
+}
+
+.add-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(123,174,255,0.45);
+}
