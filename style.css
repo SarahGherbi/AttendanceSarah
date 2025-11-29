@@ -14,6 +14,14 @@ h1, h2 {
     margin-bottom: 20px;
 }
 
+/* Header image / hero */
+.header-hero { text-align:center; margin-bottom:12px; }
+.header-image { max-width:260px; width:100%; height:auto; display:inline-block; border-radius:8px; box-shadow:0 6px 18px rgba(16,52,86,0.06); }
+
+@media (max-width: 480px) {
+    .header-image { max-width: 200px; }
+}
+
 /* Search */
 #searchName {
     width: 100%;
@@ -33,22 +41,31 @@ h1, h2 {
 }
 
 /* Buttons */
-.buttons button {
-    padding: 12px 18px;
-    margin: 5px;
+/* Base button style used across the site */
+.btn, .buttons button, .add-btn, .session-actions button, button[type="submit"], .btn-start, .btn-close {
+    padding: 10px 16px;
+    margin: 6px;
     background: linear-gradient(135deg, #a7c8ff, #7baeff);
     color: white;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
     font-size: 14px;
     cursor: pointer;
-    transition: 0.2s;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.16s ease;
 }
 
-.buttons button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(123,174,255,0.4);
+.btn:hover, .buttons button:hover, .add-btn:hover, .session-actions button:hover, button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(123,174,255,0.32);
 }
+
+/* Variants */
+.btn-start { background: linear-gradient(90deg,#38a169,#2f855a); }
+.btn-close { background: linear-gradient(90deg,#ff6b6b,#e85a5a); }
+.add-btn { background: linear-gradient(135deg, #667eea, #764ba2); }
 
 /* Table */
 table {
@@ -173,4 +190,52 @@ td.participation {
 .add-btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 14px rgba(123,174,255,0.45);
+}
+
+/* Session card & controls (centralized styles) */
+.session-card {
+    max-width: 980px;
+    margin: 18px auto;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(16, 52, 86, 0.06);
+    background: linear-gradient(180deg, #ffffff, #fbfdff);
+}
+.session-grid {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.session-field { display:flex; flex-direction:column; min-width:170px; }
+.session-field label { font-size:13px; margin-bottom:6px; color:#334155; }
+.session-field input { padding:8px 10px; border:1px solid #e6eefc; border-radius:8px; background:#ffffff; }
+.session-actions { text-align:center; margin-top:12px; }
+.session-actions button { padding:10px 16px; border-radius:8px; border:0; cursor:pointer; font-weight:600 }
+.btn-start { background: linear-gradient(90deg,#38a169,#2f855a); color:#fff }
+.btn-start:hover { filter:brightness(0.98); }
+.btn-close { background: linear-gradient(90deg,#ff6b6b,#e85a5a); color:#fff }
+.small-muted { font-size:13px; color:#667085; margin-top:8px; text-align:center; }
+
+/* Session notice */
+#sessionNotice { display:block; padding:10px; border-radius:8px; background:#f1f5f9; color:#344054; border:1px solid #e6eefc; margin-top:12px; }
+
+/* Mini header row (session labels) */
+tr.mini th { background: transparent; color: #344054; font-weight:600; padding-top:8px; padding-bottom:8px; }
+
+/* Disabled button state */
+.buttons button[disabled], .btn-disabled { opacity:0.55; cursor:not-allowed; transform:none; box-shadow:none; }
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .session-card { padding: 14px; }
+    .buttons button { padding: 10px 12px; font-size:13px; }
+    table th, table td { padding:8px; font-size:13px; }
+    #searchName { width: 95%; }
+}
+
+@media (max-width: 600px) {
+    .session-grid { flex-direction:column; gap:10px; }
+    .session-field { min-width:100%; }
 }

@@ -23,6 +23,14 @@ if ($student_id <= 0 || $session_id <= 0) {
     exit;
 }
 
+// Ensure there is an active/open attendance session before allowing saves
+$scheck = $conn->query("SELECT id FROM attendance_sessions WHERE status='open' ORDER BY id DESC LIMIT 1");
+if (!$scheck || $scheck->num_rows === 0) {
+    http_response_code(400);
+    echo json_encode(['status' => 'error', 'message' => 'No open attendance session. Start a session first.']);
+    exit;
+}
+
 // check if record exists
 $check = $conn->prepare(
     "SELECT id FROM attendance_records WHERE student_id=? AND session_id=?"
